@@ -1,0 +1,7 @@
+# Ignore editor directories
+.idea/
+*.swp
+.junie/
+
+# Ignore temporary files and notes
+*.temp
